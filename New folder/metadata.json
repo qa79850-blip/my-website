@@ -1,0 +1,6 @@
+{
+  "name": "NOOR — The Quran Experience",
+  "description": "Discover the Holy Quran through an elegant digital experience. Explore all 114 Surahs, read Quranic passages, and access available recitations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
